@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Development — Crypto Donate</title>
+  <meta name="description" content="Support open-source Android kernel and module development via crypto.">
+  <meta name="theme-color" content="#0d1117">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Support Development — Crypto Donate">
+  <meta property="og:description" content="Support open-source Android kernel and module development via crypto.">
+  <meta property="og:image" content="https://shekanya23.github.io/assets/maskable_icon_x512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://shekanya23.github.io/assets/maskable_icon_x512.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="canonical" href="https://shekanya23.github.io/donate/">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:url" content="https://shekanya23.github.io/donate/">
+  <meta property="og:site_name" content="Developer Portfolio & Projects">
+  <meta name="twitter:title" content="Developer Portfolio & Projects">
+</head>
+<body>
+  <main class="container">
+    <div class="card header">
+      <h1>☕ Support Development</h1>
+      <p>Thank you for using my kernels, modules, and tools! Tap any wallet address to copy it.</p>
+      <div>
+        <a class="btn gh" href="/">← Back to Home</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="crypto-box">
+        <div class="crypto-head">
+          <div>
+            <div class="net-name notranslate" translate="no">💎 TON Network</div>
+            <div class="coins notranslate" translate="no">USDT • GRAM • NOT</div>
+          </div>
+          <button class="qr-toggle" type="button" onclick="toggleQR(this)">
+            <span class="qr-show">Show QR</span>
+            <span class="qr-hide">Hide QR</span>
+          </button>
+        </div>
+        <div class="wallet notranslate" translate="no" data-addr="UQC70_GShYhfGEwZcAf62C6onh0kvejlg0k5yihgQmedHzji" onclick="copyAddr(this)">UQC70_GShYhfGEwZcAf62C6onh0kvejlg0k5yihgQmedHzji</div>
+        <div class="hint">Click address to copy</div>
+        <div class="qr-wrap">
+          <img class="qr" width="231" height="231" data-src="https://raw.githubusercontent.com/shekanya23/shekanya23/main/assets/ton-qr.png" alt="TON QR">
+        </div>
+      </div>
+
+      <div class="crypto-box">
+        <div class="crypto-head">
+          <div>
+            <div class="net-name notranslate" translate="no">🔴 TRON Network (TRC-20)</div>
+            <div class="coins notranslate" translate="no">USDT</div>
+          </div>
+          <button class="qr-toggle" type="button" onclick="toggleQR(this)">
+            <span class="qr-show">Show QR</span>
+            <span class="qr-hide">Hide QR</span>
+          </button>
+        </div>
+        <div class="wallet notranslate" translate="no" data-addr="TUJYwySyvAgeewoXMAMbmik4GHLGvQkmgm" onclick="copyAddr(this)">TUJYwySyvAgeewoXMAMbmik4GHLGvQkmgm</div>
+        <div class="hint">Click address to copy</div>
+        <div class="qr-wrap">
+          <img class="qr" width="231" height="231" data-src="https://raw.githubusercontent.com/shekanya23/shekanya23/main/assets/tron-qr.png" alt="TRON QR">
+        </div>
+      </div>
+
+      <div class="crypto-box">
+        <div class="crypto-head">
+          <div>
+            <div class="net-name notranslate" translate="no">🟠 Bitcoin Network</div>
+            <div class="coins notranslate" translate="no">BTC</div>
+          </div>
+          <button class="qr-toggle" type="button" onclick="toggleQR(this)">
+            <span class="qr-show">Show QR</span>
+            <span class="qr-hide">Hide QR</span>
+          </button>
+        </div>
+        <div class="wallet notranslate" translate="no" data-addr="bc1qln7jyhs3hq4nwentjrvuznfpjtm76xpmyvyt8w" onclick="copyAddr(this)">bc1qln7jyhs3hq4nwentjrvuznfpjtm76xpmyvyt8w</div>
+        <div class="hint">Click address to copy</div>
+        <div class="qr-wrap">
+          <img class="qr" width="231" height="231" data-src="https://raw.githubusercontent.com/shekanya23/shekanya23/main/assets/btc-qr.png" alt="BTC QR">
+        </div>
+      </div>
+
+      <div class="crypto-box">
+        <div class="crypto-head">
+          <div>
+            <div class="net-name notranslate" translate="no">🔷 EVM Networks (BNB Smart Chain • Arbitrum • Base)</div>
+            <div class="coins notranslate" translate="no">BNB • ETH • USDT • USDC</div>
+          </div>
+          <button class="qr-toggle" type="button" onclick="toggleQR(this)">
+            <span class="qr-show">Show QR</span>
+            <span class="qr-hide">Hide QR</span>
+          </button>
+        </div>
+        <div class="wallet notranslate" translate="no" data-addr="0x3CD57d8EB26051c39c7f9981ee089ea4c21FE380" onclick="copyAddr(this)">0x3CD57d8EB26051c39c7f9981ee089ea4c21FE380</div>
+        <div class="hint">Click address to copy</div>
+        <div class="qr-wrap">
+          <img class="qr" width="231" height="231" data-src="https://raw.githubusercontent.com/shekanya23/shekanya23/main/assets/evm-qr.png" alt="EVM QR">
+        </div>
+      </div>
+
+      <div class="crypto-box">
+        <div class="crypto-head">
+          <div>
+            <div class="net-name notranslate" translate="no">🟣 Solana Network</div>
+            <div class="coins notranslate" translate="no">SOL • USDT • USDC</div>
+          </div>
+          <button class="qr-toggle" type="button" onclick="toggleQR(this)">
+            <span class="qr-show">Show QR</span>
+            <span class="qr-hide">Hide QR</span>
+          </button>
+        </div>
+        <div class="wallet notranslate" translate="no" data-addr="HpKNEQ9gRCRrSK9ry4FSVJdZVPzoeU6fe6b99q5E6Chq" onclick="copyAddr(this)">HpKNEQ9gRCRrSK9ry4FSVJdZVPzoeU6fe6b99q5E6Chq</div>
+        <div class="hint">Click address to copy</div>
+        <div class="qr-wrap">
+          <img class="qr" width="231" height="231" data-src="https://raw.githubusercontent.com/shekanya23/shekanya23/main/assets/solana-qr.png" alt="Solana QR">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/donate.js" defer></script>
+  <script data-goatcounter="https://shekanya23.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
